@@ -1,6 +1,6 @@
 # Presentación en Gamma
 
-- **Enlace público de Gamma:**
+- **Enlace público de Gamma:** https://gamma.app/docs/Convivencia-escolar-en-3-ano-A-9niqt0glngn11it
 
 ## Estructura obligatoria (5 láminas)
 1. Portada (tema, nombre, carrera)
